@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Notis — Noticing more so you lose less.</title>
+  <title>Notis — Perform from who you are.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -15,26 +15,46 @@
 <div class="shell">
   <aside class="sidebar">
     <div>
-      <div class="brand">Notis</div>
-      <div class="tagline">Noticing more so you lose less.</div>
+      <div class="brand-block">
+        <!-- Notis bell+person mark -->
+        <svg class="brand-icon" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Notis">
+          <defs>
+            <linearGradient id="notis-grad" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#3B2CC7"/>
+              <stop offset="100%" stop-color="#6B5CE8"/>
+            </linearGradient>
+          </defs>
+          <!-- head -->
+          <circle cx="40" cy="14" r="7" fill="url(#notis-grad)"/>
+          <!-- bell body -->
+          <path d="M40 24 C24 24 16 34 16 46 L16 54 C16 57.3 18.7 60 22 60 L58 60 C61.3 60 64 57.3 64 54 L64 46 C64 34 56 24 40 24 Z" fill="url(#notis-grad)"/>
+          <!-- clapper -->
+          <rect x="35" y="59" width="10" height="8" rx="4" fill="url(#notis-grad)"/>
+        </svg>
+        <div class="brand-text">
+          <div class="brand">Notis</div>
+          <div class="tagline">Perform from who you are.</div>
+        </div>
+      </div>
     </div>
     <nav class="nav" id="nav">
-      <div class="nav-section">Employee Experience</div>
+      <div class="nav-section">Your Journey</div>
       <a onclick="goTo('landing')" data-screen="landing"><span class="num">00</span> Overview</a>
-      <a onclick="goTo('inbox')" data-screen="inbox"><span class="num">01</span> SMS Inbox</a>
-      <a onclick="goTo('checkin')" data-screen="checkin"><span class="num">02</span> Daily Check-In</a>
-      <a onclick="goTo('privacy')" data-screen="privacy"><span class="num">03</span> Privacy Panel</a>
-      <a onclick="goTo('wearables')" data-screen="wearables"><span class="num">04</span> Wearables</a>
-      <a onclick="goTo('brief')" data-screen="brief"><span class="num">05</span> Weekly Brief</a>
-      <div class="nav-section">Organization View</div>
-      <a onclick="goTo('manager')" data-screen="manager"><span class="num">06</span> Alert View</a>
+      <a onclick="goTo('inbox')" data-screen="inbox"><span class="num">01</span> How You're Reached</a>
+      <a onclick="goTo('aligncheck')" data-screen="aligncheck"><span class="num">02</span> Alignment Check</a>
+      <a onclick="goTo('checkin')" data-screen="checkin"><span class="num">03</span> Score Reveal</a>
+      <a onclick="goTo('privacy')" data-screen="privacy"><span class="num">04</span> Your Data</a>
+      <a onclick="goTo('wearables')" data-screen="wearables"><span class="num">05</span> Connect Your Body</a>
+      <a onclick="goTo('brief')" data-screen="brief"><span class="num">06</span> 90-Day Journey</a>
+      <div class="nav-section">For Organizations</div>
+      <a onclick="goTo('manager')" data-screen="manager"><span class="num">07</span> For Organizations</a>
     </nav>
     <div class="credit">
-      <strong>Informed by Clinicians</strong>
-      Oldenburg Burnout Inventory validation
+      <strong>Informed by Research</strong>
+      MHC-SF · Dr. Corey Keyes
       <div class="backed-badges">
-        <span class="backed-badge">Emory University</span>
-        <span class="backed-badge">Techstars</span>
+        <span class="backed-badge">Techstars Emory</span>
+        <span class="backed-badge">Founder Catalyst</span>
       </div>
     </div>
   </aside>
@@ -43,67 +63,67 @@
 
   <!-- LANDING -->
   <section id="landing" class="screen">
-    <div class="eyebrow">Burnout · detected weeks before the wall</div>
-    <h1 class="title">Noticing more <em>so you lose less.</em></h1>
-    <p class="subtitle">Notis follows the pattern that no one is watching in real time and detects burnout in your workforce weeks before it arises. A 90-second daily SMS returns a clinically-grounded Professional Fulfillment Score — so individuals see their own slide first, and organizations see the signal eight weeks before a Maslach survey ever would.</p>
+    <div class="eyebrow">Human Performance · Health Optimization</div>
+    <h1 class="title">Perform from <em>who you are.</em></h1>
+    <p class="subtitle">Notis is a human performance and health optimization company building technology to help people strengthen their well-being, improve positive mental health, and perform at their best. We help people notice what's happening beneath the surface — and take meaningful action toward greater alignment and flourishing.</p>
 
     <div class="backed-strip">
-      <span>Backed by</span>
-      <span class="pill">Emory University</span>
-      <span class="pill">Techstars</span>
-      <span>Informed by Clinicians</span>
+      <span>Informed by</span>
+      <span class="pill">Dr. Corey Keyes</span>
+      <span class="pill">MHC-SF</span>
+      <span>Techstars Emory Founder Catalyst</span>
     </div>
 
-    <!-- Phone enroll bar -->
+    <!-- Waitlist bar -->
     <div class="enroll-bar">
       <div class="enroll-label">
-        <strong>Start a check-in</strong>
-        <span>Enter an employee phone number — the first SMS lands in seconds.</span>
+        <strong>Join the waitlist</strong>
+        <span>Be among the first to begin your 90-day journey with Notis.</span>
       </div>
       <div class="enroll-input-wrap">
-        <input type="tel" class="enroll-input" id="enroll-phone" placeholder="(555) 123-4567" autocomplete="off" oninput="formatPhone(this)">
-        <button class="enroll-btn" onclick="sendCheckIn()">Send check-in →</button>
+        <input type="email" class="enroll-input" id="enroll-email" placeholder="your@email.com" autocomplete="off">
+        <button class="enroll-btn" onclick="sendCheckIn()">Join waitlist →</button>
       </div>
-      <div class="enroll-confirm" id="enroll-confirm">✓ Check-in queued. Opening the thread…</div>
+      <div class="enroll-confirm" id="enroll-confirm">✓ You're on the list. We'll be in touch.</div>
     </div>
 
     <div class="cta-row">
-      <button class="btn" onclick="goTo('inbox')">See the morning check-in →</button>
-      <button class="btn ghost" onclick="goTo('wearables')">Connect a wearable</button>
-      <button class="btn ghost" onclick="goTo('manager')">View as organization</button>
+      <button class="btn" onclick="goTo('inbox')">See how you're reached →</button>
+      <button class="btn ghost" onclick="goTo('aligncheck')">Take the Alignment Check</button>
+      <button class="btn ghost" onclick="goTo('manager')">For organizations</button>
     </div>
 
     <div class="landing-cards">
-      <div class="lc" onclick="goTo('inbox')">
-        <div class="step">01 · 8:47 AM</div>
-        <h3>The text arrives</h3>
-        <p>Twenty minutes after shift-end. Pinned above the staffing texts. Not an app — a thread that meets them where they already are.</p>
+      <div class="lc" onclick="goTo('aligncheck')">
+        <div class="step">01 · 3 minutes</div>
+        <h3>The Alignment Check</h3>
+        <p>14 questions across Inner State, Connection, and Alignment — grounded in Dr. Corey Keyes' Mental Health Continuum. Understand where you are before deciding where to go.</p>
       </div>
       <div class="lc" onclick="goTo('checkin')">
-        <div class="step">02 · 90 seconds</div>
-        <h3>Three questions, one number</h3>
-        <p>Reply with three digits. After the third, an 8-second pause. Then the Professional Fulfillment Score lands.</p>
+        <div class="step">02 · Your pattern</div>
+        <h3>Flourishing or languishing?</h3>
+        <p>Your answers reveal a pattern across three dimensions. Not a diagnosis — a starting point. The score is yours. You give it meaning.</p>
       </div>
-      <div class="lc" onclick="goTo('wearables')">
-        <div class="step">03 · Passive signal</div>
-        <h3>The wearable confirms it</h3>
-        <p>Optional. HRV, sleep, and resting heart rate cross-validate the score — so an off-day doesn't get explained away.</p>
+      <div class="lc" onclick="goTo('brief')">
+        <div class="step">03 · 90 days</div>
+        <h3>The 90-day reset</h3>
+        <p>An AI agent that understands the whole person behind your performance. Goals, values, routines, relationships, environment — and personalized actions that build toward flourishing.</p>
       </div>
     </div>
 
     <div class="landing-meta">
-      <div class="lm-block"><div class="v grad">8 wks</div><div class="k">Earlier detection than the Maslach episodic survey</div></div>
-      <div class="lm-block"><div class="v">$142K</div><div class="k">Replacement cost per departing clinician</div></div>
-      <div class="lm-block"><div class="v">3.2 hrs</div><div class="k">Returned per week by the AI admin agent</div></div>
-      <div class="lm-block"><div class="v grad">48 hrs</div><div class="k">Employee head-start before any org-level signal updates</div></div>
+      <div class="lm-block"><div class="v grad">1 in 3</div><div class="k">Adults are languishing — Dr. Corey Keyes</div></div>
+      <div class="lm-block"><div class="v">14</div><div class="k">Questions. The full MHC-SF Alignment Check takes 3 minutes</div></div>
+      <div class="lm-block"><div class="v">90</div><div class="k">Days to build the awareness and behaviors to flourish beyond the platform</div></div>
+      <div class="lm-block"><div class="v grad">Whole</div><div class="k">Person approach — emotional, physical, relational, purposeful</div></div>
     </div>
   </section>
 
   <!-- INBOX -->
   <section id="inbox" class="screen" style="display:none">
-    <div class="eyebrow">Screen 01 · SMS Inbox</div>
-    <h1 class="title" style="font-size: 42px;">It's a text. <em>Not an app.</em></h1>
-    <p class="subtitle">The employee's lockscreen at 8:47am, twenty minutes after shift-end. Notis sits pinned above scheduling and HR. The contact card shows the verified checkmark and the subtitle "Confidential check-in" — not "Wellness".</p>
+    <div class="eyebrow">Screen 01 · How You're Reached</div>
+    <h1 class="title" style="font-size: 42px;">It meets you <em>where you are.</em></h1>
+    <p class="subtitle">Your daily check-in arrives as a text — pinned above everything else, verified, and framed as a confidential conversation. Not a wellness app. Not a notification badge. A thread that feels like a person checking in on you.</p>
 
     <div class="phone-stage">
       <div class="phone">
@@ -113,11 +133,11 @@
           <div class="inbox-title">Messages</div>
           <div class="inbox-search">🔍  Search</div>
           <div class="inbox-list">
-            <div class="inbox-item pinned" onclick="goTo('checkin')">
+            <div class="inbox-item pinned" onclick="goTo('aligncheck')">
               <div class="avatar verified">N</div>
               <div>
                 <div class="inbox-name"><span class="pinned-icon">📌</span> Notis <span style="font-size:10px;color:var(--muted);font-weight:400">· Confidential check-in</span></div>
-                <div class="inbox-preview">Morning. 3 quick questions — 90 seconds. You'll get your score back here.</div>
+                <div class="inbox-preview">Time for your daily check-in. 3 questions, about 3 minutes. You'll get your score back here.</div>
               </div>
               <div style="text-align:right">
                 <div class="inbox-time">8:47 AM</div>
@@ -125,18 +145,18 @@
               </div>
             </div>
             <div class="inbox-item">
-              <div class="avatar" style="background:#7a8a7a">SD</div>
+              <div class="avatar" style="background:#7a8a7a">JR</div>
               <div>
-                <div class="inbox-name">Susan (Manager)</div>
-                <div class="inbox-preview">Reminder: unit huddle Friday 7am. Staffing discussion continued.</div>
+                <div class="inbox-name">Jordan (Work)</div>
+                <div class="inbox-preview">Hey, are you coming to the team lunch today? Let me know!</div>
               </div>
               <div class="inbox-time">7:12 AM</div>
             </div>
             <div class="inbox-item">
-              <div class="avatar" style="background:#8a7a7a">SC</div>
+              <div class="avatar" style="background:#8a7a7a">CA</div>
               <div>
-                <div class="inbox-name">ScheduleConnect</div>
-                <div class="inbox-preview">You have 3 open shifts this pay period. Reply 1 for details.</div>
+                <div class="inbox-name">Calendar Alerts</div>
+                <div class="inbox-preview">Reminder: 1:1 with your manager today at 2pm.</div>
               </div>
               <div class="inbox-time">6:30 AM</div>
             </div>
@@ -161,17 +181,17 @@
       </div>
 
       <div class="context-panel">
-        <div class="stage-label">Design choice</div>
+        <div class="stage-label">Design intention</div>
         <h3>Pinned above the noise</h3>
-        <p>The morning check-in lives next to a partner's text, not next to an HR portal. Verified contact, no app icon, no notification badge demanding a tap — the same texture as a colleague checking in.</p>
+        <p>Your daily check-in lives next to a message from someone who knows you — not inside a wellness portal. Verified contact, no app badge, no friction. The same texture as a person checking in on you.</p>
         <div class="meta">
           <div class="meta-row"><span class="k">Sender</span><span class="v">Notis · verified</span></div>
-          <div class="meta-row"><span class="k">Delivered</span><span class="v">8:47 AM · post-shift</span></div>
+          <div class="meta-row"><span class="k">Delivered</span><span class="v">Daily · your chosen time</span></div>
           <div class="meta-row"><span class="k">Subtitle</span><span class="v">Confidential check-in</span></div>
-          <div class="meta-row"><span class="k">Carrier route</span><span class="v">Twilio short-code</span></div>
+          <div class="meta-row"><span class="k">Part of</span><span class="v">Your 90-day reset</span></div>
         </div>
         <div class="cta-row">
-          <button class="btn" onclick="goTo('checkin')">Open the thread →</button>
+          <button class="btn" onclick="goTo('aligncheck')">Begin the Alignment Check →</button>
         </div>
       </div>
     </div>
@@ -179,9 +199,9 @@
 
   <!-- CHECK-IN -->
   <section id="checkin" class="screen" style="display:none">
-    <div class="eyebrow">Screen 02 · Check-In + Score Reveal</div>
-    <h1 class="title" style="font-size: 42px;">Three numbers. One <em>computed</em> reveal.</h1>
-    <p class="subtitle">Each reply prompts the next question within two seconds. After the third answer, an 8-second "Scoring…" pause — a deliberate beat that makes the score feel earned, not canned. The score lands as a single bubble in the same thread.</p>
+    <div class="eyebrow">Screen 03 · Alignment Check · Score Reveal</div>
+    <h1 class="title" style="font-size: 42px;">Three questions. One <em>honest</em> reveal.</h1>
+    <p class="subtitle">Each reply prompts the next question within two seconds. After the third answer, an 8-second "Scoring…" pause — a deliberate beat that makes the score feel earned, not canned. Your Alignment Score lands as a single bubble in the same thread.</p>
 
     <div class="phone-stage">
       <div class="phone">
@@ -196,8 +216,8 @@
           </div>
           <div class="thread" id="thread">
             <div class="bubble-meta">Today · 8:47 AM</div>
-            <div class="bubble-row them"><div class="bubble them">Morning. 3 quick questions — takes 90 seconds. You'll get your score back here.</div></div>
-            <div class="bubble-row them"><div class="bubble them"><strong>1 of 3</strong> &nbsp;On a scale of 1–10, how emotionally drained do you feel right now? (1 = fully rested, 10 = empty)</div></div>
+            <div class="bubble-row them"><div class="bubble them">Time for your daily check-in. 3 questions — about 3 minutes. You'll get your Alignment Score back here.</div></div>
+            <div class="bubble-row them"><div class="bubble them"><strong>1 of 3 · Inner State</strong> &nbsp;During the past month, how often did you feel happy?</div></div>
           </div>
           <div class="sms-input-bar">
             <input type="text" class="sms-input" id="reply" placeholder="iMessage" autocomplete="off" onkeydown="if(event.key==='Enter')sendReply()">
@@ -208,22 +228,22 @@
 
       <div class="context-panel">
         <div class="stage-label">What's happening</div>
-        <h3 id="ci-stage">Question 1 · emotional exhaustion</h3>
-        <p id="ci-desc">Reply with a number 1–10. Try <strong>8</strong>. The next question will arrive within two seconds.</p>
+        <h3 id="ci-stage">Question 1 · Inner State</h3>
+        <p id="ci-desc">Choose an answer. The next question arrives within two seconds.</p>
         <div class="meta">
-          <div class="meta-row"><span class="k">Latency target</span><span class="v">&lt; 2s per reply</span></div>
-          <div class="meta-row"><span class="k">Total time</span><span class="v">~90 seconds</span></div>
-          <div class="meta-row"><span class="k">Scoring</span><span class="v">Stanford PFI + Oldenburg</span></div>
-          <div class="meta-row"><span class="k">Cohort</span><span class="v">Validation n=412</span></div>
+          <div class="meta-row"><span class="k">Dimensions</span><span class="v">Inner State · Connection · Alignment</span></div>
+          <div class="meta-row"><span class="k">Framework</span><span class="v">MHC-SF · Dr. Corey Keyes</span></div>
+          <div class="meta-row"><span class="k">Scoring</span><span class="v">Flourishing · Realigning · Rebuilding</span></div>
+          <div class="meta-row"><span class="k">Purpose</span><span class="v">Well-being assessment, not a diagnosis</span></div>
         </div>
 
         <div class="advisory" style="margin-top: 18px;">
-          <strong style="color:var(--ink-soft)">Signature beat:</strong> after the third answer, the thread will show "Scoring…" for ~8 seconds. The score arrives as one bubble; the tier emoji renders 200ms after the number.
+          <strong style="color:var(--ink-soft)">Signature beat:</strong> after the third answer, the thread will show "Scoring…" for ~8 seconds. Your Alignment Score arrives as one bubble — your pattern, in plain language.
         </div>
 
         <div class="cta-row">
           <button class="btn ghost" onclick="resetCheckin()">↺ Reset thread</button>
-          <button class="btn" onclick="goTo('privacy')">See what the org sees →</button>
+          <button class="btn" onclick="goTo('privacy')">See your data privacy →</button>
         </div>
       </div>
     </div>
@@ -231,70 +251,51 @@
 
   <!-- PRIVACY -->
   <section id="privacy" class="screen" style="display:none">
-    <div class="eyebrow">Screen 03 · Privacy Panel</div>
-    <h1 class="title" style="font-size: 42px;">Managers see team trends. <em>Not this.</em></h1>
-    <p class="subtitle">Three columns. Live. Every data point Notis generates — including any signal from a connected wearable — falls into exactly one column. The Employee-First Alert gives the individual a 48-hour head start before any org-level number updates.</p>
+    <div class="eyebrow">Screen 04 · Your Data</div>
+    <h1 class="title" style="font-size: 42px;">Your journey. <em>Your data.</em></h1>
+    <p class="subtitle">Everything Notis learns about you belongs to you. Your answers, your scores, your wearable signals — they exist to help you understand yourself more clearly. You decide what, if anything, you choose to share.</p>
 
-    <div class="privacy-cols">
+    <div class="privacy-cols" style="grid-template-columns: repeat(2, 1fr);">
       <div class="priv-col">
-        <div class="who">Only You</div>
-        <h4>The Employee</h4>
+        <div class="who">Always · Only You</div>
+        <h4>Your private space</h4>
         <div class="priv-list">
-          <div class="priv-item you" style="animation-delay:0.1s"><span class="ico">→</span> Your Q1–Q3 answers verbatim</div>
-          <div class="priv-item you" style="animation-delay:0.25s"><span class="ico">→</span> Your daily PFS score (6.2)</div>
-          <div class="priv-item you" style="animation-delay:0.4s"><span class="ico">→</span> Your trajectory chart</div>
+          <div class="priv-item you" style="animation-delay:0.1s"><span class="ico">→</span> Your check-in answers verbatim</div>
+          <div class="priv-item you" style="animation-delay:0.25s"><span class="ico">→</span> Your Alignment Score and trend</div>
+          <div class="priv-item you" style="animation-delay:0.4s"><span class="ico">→</span> Your Inner State, Connection & Alignment breakdown</div>
           <div class="priv-item you" style="animation-delay:0.55s"><span class="ico">→</span> Your wearable signals (HRV, sleep, RHR)</div>
-          <div class="priv-item you" style="animation-delay:0.7s"><span class="ico">→</span> Your weekly brief & insight</div>
-          <div class="priv-item you" style="animation-delay:0.85s"><span class="ico">→</span> Micro-intervention completions</div>
+          <div class="priv-item you" style="animation-delay:0.7s"><span class="ico">→</span> Your 90-day journey insights</div>
+          <div class="priv-item you" style="animation-delay:0.85s"><span class="ico">→</span> Your personalized actions and completions</div>
         </div>
       </div>
       <div class="priv-col">
-        <div class="who">Manager · team aggregate</div>
-        <h4>Team-level only</h4>
+        <div class="who">Only if you choose to share</div>
+        <h4>Your choice, always</h4>
         <div class="priv-list">
-          <div class="priv-item mgr" style="animation-delay:0.3s"><span class="ico">→</span> Team median score (n≥8)</div>
-          <div class="priv-item mgr" style="animation-delay:0.45s"><span class="ico">→</span> Week-over-week trend</div>
-          <div class="priv-item mgr" style="animation-delay:0.6s"><span class="ico">→</span> Alert when team median drops &gt; 0.8</div>
-          <div class="priv-item mgr" style="animation-delay:0.75s"><span class="ico">→</span> <em>Never:</em> individual scores</div>
-          <div class="priv-item mgr" style="animation-delay:0.9s"><span class="ico">→</span> <em>Never:</em> raw wearable data</div>
+          <div class="priv-item mgr" style="animation-delay:0.3s"><span class="ico">→</span> Sharing with a coach or accountability partner</div>
+          <div class="priv-item mgr" style="animation-delay:0.45s"><span class="ico">→</span> Aggregate, anonymous org wellness signals</div>
+          <div class="priv-item mgr" style="animation-delay:0.6s"><span class="ico">→</span> Export your own data at any time</div>
+          <div class="priv-item mgr" style="animation-delay:0.75s"><span class="ico">→</span> <em>Never:</em> shared without your explicit consent</div>
+          <div class="priv-item mgr" style="animation-delay:0.9s"><span class="ico">→</span> <em>Never:</em> sold or used for advertising</div>
         </div>
       </div>
-      <div class="priv-col">
-        <div class="who">Organization · HR</div>
-        <h4>System-level only</h4>
-        <div class="priv-list">
-          <div class="priv-item hr" style="animation-delay:0.5s"><span class="ico">→</span> System-wide PFS distribution</div>
-          <div class="priv-item hr" style="animation-delay:0.65s"><span class="ico">→</span> Cost-of-inaction model inputs</div>
-          <div class="priv-item hr" style="animation-delay:0.8s"><span class="ico">→</span> Aggregate Time-Returned hours</div>
-          <div class="priv-item hr" style="animation-delay:0.95s"><span class="ico">→</span> <em>Never:</em> team-level below n=8</div>
-          <div class="priv-item hr" style="animation-delay:1.1s"><span class="ico">→</span> <em>Never:</em> your name or device</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="toggle-row">
-      <div>
-        <h4>Employee-First Alert · 48-hour head start</h4>
-        <p>If your score drops &gt; 1.0 over 14 days, you get a private SMS first. The team-level signal updates 48 hours later. You'll see a visible countdown in the thread.</p>
-      </div>
-      <div class="switch" id="efa-switch" onclick="toggleEFA()"></div>
     </div>
 
     <div class="advisory">
-      <strong style="color:var(--ink-soft)">Informed by Clinicians:</strong> Oldenburg Burnout Inventory cross-validation cohort (n=412). Research partnership with Emory University; participant in the Techstars accelerator.
+      <strong style="color:var(--ink-soft)">Grounded in research:</strong> The Alignment Check uses the Mental Health Continuum–Short Form (MHC-SF), developed by Dr. Corey L. M. Keyes. It is intended as a well-being assessment and is not a medical diagnosis. Notis Health is a participant in the Techstars Emory Founder Catalyst program.
     </div>
 
     <div class="cta-row">
-      <button class="btn ghost" onclick="goTo('checkin')">← Back to thread</button>
-      <button class="btn" onclick="goTo('wearables')">Connect a wearable →</button>
+      <button class="btn ghost" onclick="goTo('checkin')">← Back to check-in</button>
+      <button class="btn" onclick="goTo('wearables')">Connect your body →</button>
     </div>
   </section>
 
   <!-- WEARABLES -->
   <section id="wearables" class="screen" style="display:none">
-    <div class="eyebrow">Screen 04 · Wearable Integration</div>
+    <div class="eyebrow">Screen 05 · Connect Your Body</div>
     <h1 class="title" style="font-size: 42px;">The body says it <em>before you do.</em></h1>
-    <p class="subtitle">Optional. Connect an Apple Watch, Oura, Whoop, Fitbit, or Garmin. Three passive signals — HRV, sleep efficiency, resting heart rate — cross-validate your daily score, so a bad night doesn't get written off as nothing. Raw data never leaves your column.</p>
+    <p class="subtitle">Optional. Connect an Apple Watch, Oura, Whoop, Fitbit, or Garmin. Three passive signals — HRV, sleep efficiency, resting heart rate — cross-validate your Alignment Score, so a difficult week doesn't get dismissed. Your raw data never leaves your private space.</p>
 
     <div class="wear-grid">
       <div class="wear-card connected" id="wear-apple" onclick="toggleWearable('apple')">
@@ -365,7 +366,7 @@
 
     <div class="signals-card">
       <h3>Three signals we read · nothing else</h3>
-      <div class="sub">When the wearable signal diverges from your self-report by more than 1.4σ, a private note appears in your weekly brief — never in the org view.</div>
+      <div class="sub">When the wearable signal diverges from your self-report, a private note appears in your 90-day journey insights — visible only to you.</div>
 
       <div class="signal-row">
         <div class="sig-name">
@@ -375,8 +376,8 @@
         <div class="sig-val">38<span class="unit">ms</span></div>
         <div class="sig-spark">
           <svg viewBox="0 0 200 30" preserveAspectRatio="none">
-            <path d="M 0,12 L 25,10 L 50,14 L 75,11 L 100,16 L 125,22 L 150,24 L 175,26 L 200,25" fill="none" stroke="#7a3fd1" stroke-width="2" stroke-linecap="round"/>
-            <circle cx="200" cy="25" r="3" fill="#7a3fd1"/>
+            <path d="M 0,12 L 25,10 L 50,14 L 75,11 L 100,16 L 125,22 L 150,24 L 175,26 L 200,25" fill="none" stroke="#4A3ADB" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="200" cy="25" r="3" fill="#4A3ADB"/>
           </svg>
         </div>
         <div class="mini-switch" id="sig-hrv" onclick="toggleSignal('hrv')"></div>
@@ -390,8 +391,8 @@
         <div class="sig-val">73<span class="unit">%</span></div>
         <div class="sig-spark">
           <svg viewBox="0 0 200 30" preserveAspectRatio="none">
-            <path d="M 0,8 L 25,12 L 50,9 L 75,14 L 100,11 L 125,16 L 150,18 L 175,22 L 200,20" fill="none" stroke="#7a3fd1" stroke-width="2" stroke-linecap="round"/>
-            <circle cx="200" cy="20" r="3" fill="#7a3fd1"/>
+            <path d="M 0,8 L 25,12 L 50,9 L 75,14 L 100,11 L 125,16 L 150,18 L 175,22 L 200,20" fill="none" stroke="#4A3ADB" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="200" cy="20" r="3" fill="#4A3ADB"/>
           </svg>
         </div>
         <div class="mini-switch" id="sig-sleep" onclick="toggleSignal('sleep')"></div>
@@ -405,8 +406,8 @@
         <div class="sig-val">64<span class="unit">bpm</span></div>
         <div class="sig-spark">
           <svg viewBox="0 0 200 30" preserveAspectRatio="none">
-            <path d="M 0,22 L 25,20 L 50,21 L 75,18 L 100,16 L 125,12 L 150,10 L 175,8 L 200,9" fill="none" stroke="#7a3fd1" stroke-width="2" stroke-linecap="round"/>
-            <circle cx="200" cy="9" r="3" fill="#7a3fd1"/>
+            <path d="M 0,22 L 25,20 L 50,21 L 75,18 L 100,16 L 125,12 L 150,10 L 175,8 L 200,9" fill="none" stroke="#4A3ADB" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="200" cy="9" r="3" fill="#4A3ADB"/>
           </svg>
         </div>
         <div class="mini-switch" id="sig-rhr" onclick="toggleSignal('rhr')"></div>
@@ -415,33 +416,33 @@
       <div class="wear-impact">
         <div class="stat">
           <div class="v accent">+14%</div>
-          <div class="k">Signal precision · with wearable on</div>
-          <p>The model's 14-day prediction error drops from 0.71 → 0.61 PFS points when HRV and sleep are included.</p>
+          <div class="k">Alignment Score precision · with wearable connected</div>
+          <p>Physical signals like HRV and sleep efficiency give your Alignment Score more context — your body often notices a shift before you consciously do.</p>
         </div>
         <div class="stat">
           <div class="v">~6 days</div>
-          <div class="k">Earlier dip detection</div>
-          <p>HRV depression typically leads self-reported exhaustion by 4–7 days. The wearable closes that gap.</p>
+          <div class="k">Earlier pattern detection</div>
+          <p>HRV changes often precede self-reported shifts in well-being by 4–7 days. The wearable helps surface what's happening beneath the surface.</p>
         </div>
       </div>
     </div>
 
     <div class="connect-banner">
       <div class="dot"></div>
-      <div><strong>Apple Watch · last sync 4 min ago.</strong> &nbsp;Notis pulls a daily summary only. Continuous heart rate, GPS, motion, and workouts stay on your device. <span style="opacity:.7">Disconnect anytime — the SMS check-in keeps working on its own.</span></div>
+      <div><strong>Apple Watch · last sync 4 min ago.</strong> &nbsp;Notis pulls a daily summary only. Continuous heart rate, GPS, motion, and workouts stay on your device. <span style="opacity:.7">Disconnect anytime — your check-in and Alignment Score keep working on their own.</span></div>
     </div>
 
     <div class="cta-row" style="margin-top:32px">
       <button class="btn ghost" onclick="goTo('privacy')">← Privacy</button>
-      <button class="btn" onclick="goTo('brief')">See it in your weekly brief →</button>
+      <button class="btn" onclick="goTo('brief')">See your 90-day journey →</button>
     </div>
   </section>
 
   <!-- WEEKLY BRIEF -->
   <section id="brief" class="screen" style="display:none">
-    <div class="eyebrow">Screen 05 · Weekly Brief · Day 7</div>
-    <h1 class="title" style="font-size: 42px;">Day 7. Your baseline is now <em>14% sharper</em>.</h1>
-    <p class="subtitle">The pattern surfaces. An AI-generated clinical observation drawn from the employee's own data — variable, sometimes counterintuitive, never canned. With a wearable connected, the brief cross-references HRV and sleep against the self-report.</p>
+    <div class="eyebrow">Screen 06 · Your 90-Day Journey · Week 1</div>
+    <h1 class="title" style="font-size: 42px;">Week 1. Your pattern is <em>starting to emerge.</em></h1>
+    <p class="subtitle">The picture begins to form. An AI-generated insight drawn from your own data — specific, sometimes counterintuitive, never generic. With a wearable connected, the insight cross-references HRV and sleep against what you reported.</p>
 
     <div class="brief-grid">
       <div class="brief-card">
@@ -456,28 +457,28 @@
           <svg viewBox="0 0 400 180" preserveAspectRatio="none">
             <defs>
               <linearGradient id="g1" x1="0" x2="0" y1="0" y2="1">
-                <stop offset="0%" stop-color="#7a3fd1" stop-opacity="0.25"/>
-                <stop offset="100%" stop-color="#7a3fd1" stop-opacity="0"/>
+                <stop offset="0%" stop-color="#4A3ADB" stop-opacity="0.25"/>
+                <stop offset="100%" stop-color="#4A3ADB" stop-opacity="0"/>
               </linearGradient>
               <linearGradient id="gline" x1="0" x2="1" y1="0" y2="0">
-                <stop offset="0%" stop-color="#5b2bb8"/>
-                <stop offset="100%" stop-color="#b06cff"/>
+                <stop offset="0%" stop-color="#3B2CC7"/>
+                <stop offset="100%" stop-color="#6B5CE8"/>
               </linearGradient>
             </defs>
             <line x1="0" y1="60" x2="400" y2="60" stroke="#e3dceb" stroke-dasharray="2,4"/>
             <line x1="0" y1="120" x2="400" y2="120" stroke="#e3dceb" stroke-dasharray="2,4"/>
             <path d="M 20,110 L 80,135 L 140,105 L 200,90 L 260,128 L 320,80 L 380,65" fill="none" stroke="url(#gline)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M 20,110 L 80,135 L 140,105 L 200,90 L 260,128 L 320,80 L 380,65 L 380,180 L 20,180 Z" fill="url(#g1)"/>
-            <circle cx="260" cy="128" r="5" fill="#7a3fd1"/>
-            <text x="265" y="155" font-family="IBM Plex Mono" font-size="9" fill="#8a849a">↓ Thu · 14hr shift</text>
-            <circle cx="320" cy="80" r="5" fill="#7a3fd1"/>
-            <text x="295" y="70" font-family="IBM Plex Mono" font-size="9" fill="#7a3fd1">Fri · +0.9</text>
+            <circle cx="260" cy="128" r="5" fill="#4A3ADB"/>
+            <text x="265" y="155" font-family="IBM Plex Mono" font-size="9" fill="#8a849a">↓ Thu · high-demand day</text>
+            <circle cx="320" cy="80" r="5" fill="#4A3ADB"/>
+            <text x="295" y="70" font-family="IBM Plex Mono" font-size="9" fill="#4A3ADB">Fri · +0.9</text>
           </svg>
         </div>
         <div class="chart-labels"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
 
         <div class="stat-row">
-          <div class="stat"><div class="v accent">3.2 <span style="font-size:14px;color:var(--muted)">hrs</span></div><div class="k">Time Returned · AI admin agent</div></div>
+          <div class="stat"><div class="v accent">6.2</div><div class="k">Alignment Score · end of week</div></div>
           <div class="stat"><div class="v">38<span style="font-size:14px;color:var(--muted)">ms</span></div><div class="k">HRV · ⌚ Apple Watch</div></div>
           <div class="stat" style="color:var(--green)"><div class="v" style="color:var(--green)">7/7</div><div class="k">Check-ins this week</div></div>
         </div>
@@ -488,7 +489,7 @@
         <div class="insight" id="insight"></div>
 
         <div class="projection">
-          <strong>30-day projection · if patterns continue:</strong> your PFS trends to <strong style="color:var(--green)">6.9</strong> by Day 37. One change with the highest model leverage right now: <em>protect Thursday post-shift recovery</em> — the day-after dip is consistently your steepest, and your HRV confirms it (-9ms on Fridays).
+          <strong>30-day projection · if patterns continue:</strong> your Alignment Score trends toward <strong style="color:var(--green)">flourishing</strong> by Day 30. The highest-leverage action right now: <em>protect your recovery window after high-demand days</em> — your HRV drops 9ms the morning after your most demanding days, and your check-in scores follow 24 hours later.
         </div>
 
         <div class="cta-row">
@@ -499,97 +500,166 @@
 
     <div class="banner">
       <div class="dot"></div>
-      <div><strong>Cohort Pulse:</strong> peers in your cohort completed check-ins this week. Median PFS held at 5.8 (-0.2). Your trajectory is in the top quartile of recovery.</div>
+      <div><strong>Community Pulse:</strong> others in your cohort completed check-ins this week. The median Alignment Score held at 5.8. Your trajectory is moving in the right direction — you're building toward flourishing.</div>
     </div>
 
     <div class="cta-row" style="margin-top:32px">
       <button class="btn ghost" onclick="goTo('wearables')">← Wearables</button>
-      <button class="btn" onclick="goTo('manager')">Switch to organization view →</button>
+      <button class="btn" onclick="goTo('manager')">For organizations →</button>
     </div>
   </section>
 
   <!-- MANAGER -->
   <section id="manager" class="screen" style="display:none">
-    <div class="eyebrow">Screen 06 · Manager Alert View</div>
-    <h1 class="title" style="font-size: 42px;">Early signal in <em>your team.</em></h1>
-    <p class="subtitle">The first Burnout Alert Signal Notis has fired for this team. The team median dipped 0.8 this week — eight weeks before the next Maslach would surface this.</p>
+    <div class="eyebrow">Screen 07 · For Organizations</div>
+    <h1 class="title" style="font-size: 42px;">People can show up <em>and still not be flourishing.</em></h1>
+    <p class="subtitle">Attendance isn't the same as engagement. Productivity isn't the same as well-being. Performance isn't sustainable when we ignore the person producing it.</p>
 
-    <div class="dash-header">
+    <div class="org-offering">
+      <div class="org-card">
+        <div class="org-icon">◈</div>
+        <h4>Workshops</h4>
+        <p>Immersive experiences focused on positive mental health, flourishing, burnout prevention, and sustainable human performance.</p>
+      </div>
+      <div class="org-card">
+        <div class="org-icon">◎</div>
+        <h4>Speaking Engagements</h4>
+        <p>Conversations that challenge organizations to move from output-focused thinking to whole-person leadership.</p>
+      </div>
+      <div class="org-card">
+        <div class="org-icon">◉</div>
+        <h4>Webinars & Experiences</h4>
+        <p>Accessible programming on intrinsic values, employee well-being, and creating conditions for people to flourish.</p>
+      </div>
+    </div>
+
+    <div class="org-philosophy">
+      <div class="org-phil-quote">"How do we create the conditions for our people to flourish?"</div>
+      <p>We want to help organizations move beyond asking <em>"How do we get more out of our people?"</em> and begin asking a better question. Because healthier people are better positioned to build healthier organizations.</p>
+    </div>
+
+    <div class="org-section-divider">Team Flourishing Data · What organizations see</div>
+
+    <div class="dash-header" style="margin-top: 24px;">
       <div>
-        <div style="font-family:'IBM Plex Mono';font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted)">Logged in as</div>
-        <div style="font-family:'Fraunces',serif;font-size:24px;font-weight:500;margin-top:4px">Susan Delgado · Team Manager</div>
+        <div style="font-family:'IBM Plex Mono';font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted)">Team Flourishing View</div>
+        <div style="font-family:'Fraunces',serif;font-size:24px;font-weight:500;margin-top:4px">Jordan Rivera · People & Culture Lead</div>
       </div>
       <div class="who-am-i">
         <span style="width:8px;height:8px;background:var(--accent);border-radius:50%;display:inline-block"></span>
-        1 active alert · last updated 8:50 AM
+        1 flourishing signal · last updated 8:50 AM
       </div>
     </div>
 
     <div class="alert-card">
-      <span class="alert-tag">● Burnout signal · 8 wks ahead of Maslach</span>
-      <div class="alert-head">A team-level fulfillment slide just crossed the threshold.</div>
-      <div class="alert-sub">Team median dropped from 6.2 → 5.4 over the last 14 days. Pattern matches early-depletion signature. <strong>You are seeing this approximately 8 weeks before a Maslach episodic survey would surface it.</strong></div>
+      <span class="alert-tag">● Team Flourishing Signal</span>
+      <div class="alert-head">A team-level shift in well-being has been detected.</div>
+      <div class="alert-sub">Team median Alignment Score moved from 6.2 → 5.4 over the last 14 days. This pattern suggests some team members may be languishing. <strong>Notis surfaces this signal early — before it becomes disengagement or departure.</strong></div>
 
       <div class="spark">
         <svg viewBox="0 0 600 80" preserveAspectRatio="none">
           <defs>
             <linearGradient id="spark-g" x1="0" x2="1" y1="0" y2="0">
-              <stop offset="0%" stop-color="#5b2bb8"/>
-              <stop offset="100%" stop-color="#b06cff"/>
+              <stop offset="0%" stop-color="#3B2CC7"/>
+              <stop offset="100%" stop-color="#6B5CE8"/>
             </linearGradient>
           </defs>
           <line x1="0" y1="40" x2="600" y2="40" stroke="#e3dceb" stroke-dasharray="2,4"/>
           <path d="M 10,28 L 60,30 L 110,25 L 160,32 L 210,28 L 260,40 L 310,45 L 360,52 L 410,55 L 460,58 L 510,62 L 560,60 L 590,64" fill="none" stroke="url(#spark-g)" stroke-width="2.5" stroke-linecap="round"/>
-          <circle cx="590" cy="64" r="5" fill="#7a3fd1"/>
+          <circle cx="590" cy="64" r="5" fill="#4A3ADB"/>
           <text x="14" y="20" font-family="IBM Plex Mono" font-size="10" fill="#8a849a">6.2</text>
-          <text x="566" y="78" font-family="IBM Plex Mono" font-size="10" fill="#7a3fd1">5.4 ↓</text>
+          <text x="566" y="78" font-family="IBM Plex Mono" font-size="10" fill="#4A3ADB">5.4 ↓</text>
         </svg>
       </div>
 
       <div class="btn-row">
-        <button class="btn-supportive" onclick="logAction('supportive')">Schedule a supportive 1:1</button>
-        <button class="btn-suppressed" onclick="logAction('file')">
-          Log for performance file
-          <span class="tooltip">
-            <strong>This is an early signal, not a performance datapoint.</strong> 87% of supportive 1:1s in this cohort returned scores to baseline within 21 days.
-          </span>
-        </button>
+        <button class="btn-supportive" onclick="logAction('supportive')">Schedule a supportive conversation</button>
         <span id="action-confirm" style="font-size:13px;color:var(--green);margin-left:8px"></span>
       </div>
     </div>
 
     <div class="kpi-grid">
       <div class="kpi-card">
-        <div class="k">Cost of Inaction · accruing</div>
+        <div class="k">Flourishing ROI · accruing</div>
         <div class="v accent" id="coi">$0</div>
-        <div class="ticker" id="ticker">+ $14.60 / sec · turnover risk for flagged team</div>
-        <p>Modeled replacement cost at $142K per departing clinician, applied to current attrition-risk distribution.</p>
+        <div class="ticker" id="ticker">Value of retained, flourishing team members</div>
+        <p>When people are supported and flourishing, organizations see measurable improvements in retention, engagement, and sustainable performance.</p>
       </div>
       <div class="kpi-card">
-        <div class="k">Workforce That Stayed · projected</div>
+        <div class="k">People Who Stay · projected</div>
         <div class="v green">11 of 12</div>
-        <p>If a supportive 1:1 is scheduled within 7 days, modeled 12-month retention rises from 7/12 → 11/12. Avoided cost: <strong>$568K</strong>.</p>
+        <p>When languishing is noticed early and a supportive conversation happens within 7 days, modeled 12-month retention improves significantly. Flourishing people build flourishing organizations.</p>
       </div>
     </div>
 
     <div class="unit-table">
       <table>
         <thead>
-          <tr><th>Team</th><th>Headcount</th><th>Median PFS</th><th>Week Δ</th><th>Alert</th></tr>
+          <tr><th>Team</th><th>Headcount</th><th>Alignment Score</th><th>Week Δ</th><th>Signal</th></tr>
         </thead>
         <tbody>
           <tr><td><strong>Team B</strong></td><td>12</td><td>5.4</td><td class="trend-down">↓ 0.8</td><td><span class="alert-pill">● active</span></td></tr>
           <tr><td>Team — Pod 3</td><td>18</td><td>6.1</td><td class="trend-down">↓ 0.2</td><td>—</td></tr>
-          <tr><td>Team 4W</td><td>22</td><td>6.8</td><td class="trend-up">↑ 0.3</td><td>—</td></tr>
-          <tr><td>OR Suite</td><td>9</td><td>5.9</td><td class="trend-flat">flat</td><td><span style="font-size:11px;color:var(--muted);font-family:'IBM Plex Mono'">ack 4d</span></td></tr>
+          <tr><td>Team Nola</td><td>22</td><td>6.8</td><td class="trend-up">↑ 0.3</td><td>—</td></tr>
+          <tr><td>Team West</td><td>9</td><td>5.9</td><td class="trend-flat">flat</td><td><span style="font-size:11px;color:var(--muted);font-family:'IBM Plex Mono'">noted</span></td></tr>
           <tr><td>L&D</td><td>14</td><td>7.2</td><td class="trend-up">↑ 0.4</td><td>—</td></tr>
         </tbody>
       </table>
     </div>
 
     <div class="cta-row" style="margin-top:32px">
-      <button class="btn ghost" onclick="goTo('brief')">← Employee view</button>
+      <button class="btn ghost" onclick="goTo('brief')">← Individual view</button>
       <button class="btn" onclick="goTo('landing')">Back to overview</button>
+    </div>
+  </section>
+
+  <!-- ALIGNMENT CHECK (interactive phone frame) -->
+  <section id="aligncheck" class="screen" style="display:none">
+    <div class="eyebrow">Screen 02 · Alignment Check</div>
+    <h1 class="title" style="font-size: 42px;">14 questions. <em>Your honest picture.</em></h1>
+    <p class="subtitle">Grounded in the Mental Health Continuum–Short Form developed by Dr. Corey Keyes. Three dimensions — Inner State, Connection, and Alignment — reveal whether you're flourishing, realigning, or rebuilding. Not a diagnosis. A starting point.</p>
+
+    <div class="phone-stage">
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="notch"></div>
+          <div class="status-bar"><span>9:41</span><span>●●● ▮▮</span></div>
+          <div class="sms-header">
+            <span class="back" onclick="goTo('inbox')">‹</span>
+            <div class="avatar verified" style="margin-bottom:6px">N</div>
+            <div class="contact-name">Notis ✓</div>
+            <div class="contact-sub">Alignment Check</div>
+          </div>
+          <div class="thread" id="ac-thread">
+            <div class="bubble-meta">Today · 9:41 AM</div>
+            <div class="bubble-row them"><div class="bubble them">Let's see where you are. 14 questions across three dimensions — takes about 3 minutes. You'll get your Alignment Score at the end.</div></div>
+            <div class="bubble-row them"><div class="bubble them" id="ac-question-bubble"><strong>Inner State · 1 of 3</strong> &nbsp;During the past month, how often did you feel happy?</div></div>
+          </div>
+          <div class="sms-input-bar">
+            <input type="text" class="sms-input" id="ac-reply" placeholder="iMessage" autocomplete="off" onkeydown="if(event.key==='Enter')acSendReply()">
+            <button class="send-btn" onclick="acSendReply()">↑</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="context-panel">
+        <div class="stage-label">Your Alignment Check</div>
+        <h3 id="ac-stage">Inner State</h3>
+        <p id="ac-desc">How present, engaged, and fulfilled you've felt. Reply with a number 1–5.<br><br><strong>1</strong> = Never &nbsp;·&nbsp; <strong>2</strong> = Once or twice &nbsp;·&nbsp; <strong>3</strong> = About once a week &nbsp;·&nbsp; <strong>4</strong> = Almost every day &nbsp;·&nbsp; <strong>5</strong> = Every day</p>
+        <div class="meta" style="margin-top:18px">
+          <div class="meta-row"><span class="k">Dimension</span><span class="v" id="ac-dimension">Inner State</span></div>
+          <div class="meta-row"><span class="k">Question</span><span class="v" id="ac-progress">1 of 14</span></div>
+          <div class="meta-row"><span class="k">Framework</span><span class="v">MHC-SF · Dr. Corey Keyes</span></div>
+          <div class="meta-row"><span class="k">Result</span><span class="v">Flourishing · Realigning · Rebuilding</span></div>
+        </div>
+        <div class="advisory" style="margin-top:18px">
+          <strong style="color:var(--ink-soft)">Answer honestly.</strong> There are no right answers. This check-in is yours — it exists to help you understand yourself more clearly, not to evaluate you.
+        </div>
+        <div class="cta-row">
+          <button class="btn ghost" onclick="acReset()">↺ Start over</button>
+          <button class="btn" onclick="goTo('checkin')">See the score reveal →</button>
+        </div>
+      </div>
     </div>
   </section>
 

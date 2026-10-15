@@ -5,11 +5,11 @@
   --ink-soft: #4a425a;
   --muted: #8a849a;
   --line: #e3dceb;
-  --accent: #7a3fd1;
-  --accent-2: #b06cff;
-  --accent-soft: #e6d8f5;
-  --accent-grad: linear-gradient(135deg, #5b2bb8 0%, #8a4ad9 50%, #b06cff 100%);
-  --accent-grad-soft: linear-gradient(135deg, #f3eafc 0%, #ede0fa 100%);
+  --accent: #4A3ADB;
+  --accent-2: #7B6CF0;
+  --accent-soft: #ddd9f8;
+  --accent-grad: linear-gradient(135deg, #3B2CC7 0%, #4A3ADB 50%, #6B5CE8 100%);
+  --accent-grad-soft: linear-gradient(135deg, #eeedfb 0%, #e5e2f8 100%);
   --green: #4a6b4a;
   --amber: #c89a3e;
   --imsg-blue: #2c8fff;
@@ -33,18 +33,33 @@ body { min-height: 100vh; }
   display: flex; flex-direction: column;
   overflow-y: auto;
 }
+.brand-block {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.brand-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
 .brand {
   font-family: 'Fraunces', serif;
   font-weight: 600;
-  font-size: 30px;
+  font-size: 26px;
   letter-spacing: -0.025em;
   background: var(--accent-grad);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
+  line-height: 1;
 }
 .tagline {
-  font-size: 12px; color: var(--muted); margin-top: 6px;
+  font-size: 11px; color: var(--muted); margin-top: 4px;
   font-style: italic;
   font-family: 'Fraunces', serif;
 }
@@ -743,4 +758,50 @@ h1.title em {
   .signal-row { grid-template-columns: 1fr 1fr; }
   .signal-row .sig-spark { display: none; }
   .nav { flex-direction: row; flex-wrap: wrap; }
+}
+
+/* For Organizations screen */
+.org-offering {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+  margin-top: 36px;
+}
+.org-card {
+  background: var(--paper); border: 1px solid var(--line);
+  border-radius: 16px; padding: 28px;
+}
+.org-icon {
+  font-size: 24px; color: var(--accent); margin-bottom: 12px;
+  font-family: 'IBM Plex Mono';
+}
+.org-card h4 {
+  font-family: 'Fraunces', serif; font-size: 20px; font-weight: 500;
+  letter-spacing: -0.01em; margin-bottom: 10px;
+}
+.org-card p {
+  font-size: 13px; color: var(--ink-soft); line-height: 1.6;
+}
+.org-philosophy {
+  margin-top: 40px; padding: 32px; background: var(--ink); color: var(--paper);
+  border-radius: 16px;
+}
+.org-phil-quote {
+  font-family: 'Fraunces', serif; font-size: 28px; font-weight: 400;
+  letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 16px;
+  color: var(--paper);
+}
+.org-philosophy p {
+  font-size: 14px; color: rgba(245,242,248,0.7); line-height: 1.6; max-width: 620px;
+}
+@media (max-width: 900px) {
+  .org-offering { grid-template-columns: 1fr; }
+}
+.org-section-divider {
+  margin-top: 48px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--muted);
 }
