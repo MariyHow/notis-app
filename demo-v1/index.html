@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f5fc">
+  <meta name="description" content="Explore a preview of the Notis Health journey from insight to meaningful action.">
+  <title>Notis Health — From Insight to Action (Preview)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/notis-bell.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="feedback-config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a href="#welcome" class="brand" data-step="welcome" aria-label="Notis Health demo home"><img class="brand-mark" src="assets/notis-bell.png" alt="" width="56" height="56"><span><strong>Notis</strong><small>Perform from who you are.</small></span></a>
+      <div class="side-caption">YOUR EXPERIENCE</div>
+      <nav aria-label="Demo navigation">
+        <button data-step="welcome"><span>01</span> Welcome</button>
+        <button data-step="understand"><span>02</span> Understand yourself</button>
+        <button data-step="actions"><span>03</span> Take action</button>
+        <button data-step="connect"><span>04</span> Connect with people</button>
+        <button data-step="reflect"><span>05</span> Reflect & move forward</button>
+      </nav>
+      <div class="side-bottom"><div class="eyebrow">DEMO PREVIEW · V1</div><p>Sample results and stories are illustrative. No login or personal data is collected by this demo. An optional external feedback form may collect the answers you choose to submit.</p><a href="https://www.notishealth.com/" target="_blank" rel="noopener noreferrer">Visit Notis Health ↗</a></div>
+    </aside>
+    <main class="main">
+      <div class="notice"><span class="notice-dot"></span><strong>Interactive product preview</strong><span>Illustrative examples—not an assessment, AI coach, or active messaging service.</span></div>
+      <div class="topline"><span id="step-label">01 / 05 · WELCOME</span><span id="progress-label">Explore at your own pace</span></div>
+      <div class="progress" aria-hidden="true"><div id="progress-bar"></div></div>
+
+      <section class="screen" id="welcome" aria-labelledby="welcome-title">
+        <div class="eyebrow">HUMAN FLOURISHING · REAL-WORLD ACTION</div>
+        <h1 id="welcome-title">A better life happens <em>beyond the screen.</em></h1>
+        <p class="lead">Notis helps you understand what matters, choose one manageable next step, and connect with the people and experiences that make life meaningful.</p>
+        <div class="hero-panel"><div class="symbol">✦</div><p>Understand yourself <span>→</span> Take meaningful action <span>→</span> Reflect and grow</p></div>
+        <div class="cards three">
+          <article class="card"><span class="mini-label">01 / INSIGHT</span><h3>Notice what matters</h3><p>Explore three dimensions of well-being without reducing yourself to a number.</p></article>
+          <article class="card"><span class="mini-label">02 / ACTION</span><h3>Start small</h3><p>Pick a realistic action that works for your current situation.</p></article>
+          <article class="card"><span class="mini-label">03 / PEOPLE</span><h3>Stay human</h3><p>Use technology to support connection—not replace it.</p></article>
+        </div>
+        <div class="actions-row"><button class="btn primary" data-next="understand">Explore the experience <span>→</span></button><a class="btn outline" href="https://www.notishealth.com/alignment-check" target="_blank" rel="noopener noreferrer">Take the real Alignment Check ↗</a></div>
+      </section>
+
+      <section class="screen" id="understand" aria-labelledby="understand-title" hidden>
+        <div class="eyebrow">UNDERSTAND YOURSELF</div>
+        <h1 id="understand-title">Your experience is <em>your own.</em></h1>
+        <p class="lead">Imagine a student who feels purposeful and generally positive, but wants a stronger sense of belonging. Here is an <strong>illustrative profile</strong>, not a live Alignment Check result.</p>
+        <div class="result-head"><div><span class="mini-label">SAMPLE PROFILE · A COLLEGE STUDENT</span><h2>Life has more than one dimension.</h2></div><span class="sample-pill">Sample data only</span></div>
+        <div class="dimension-list">
+          <div class="dimension"><div><strong>Inner State</strong><span>How life feels emotionally</span></div><div class="meter"><i style="width:78%"></i></div><strong class="num">Sample: 78%</strong></div>
+          <div class="dimension"><div><strong>Connection</strong><span>Belonging, contribution, relationships</span></div><div class="meter"><i style="width:42%"></i></div><strong class="num">Sample: 42%</strong></div>
+          <div class="dimension"><div><strong>Alignment</strong><span>Direction, growth, agency</span></div><div class="meter"><i style="width:83%"></i></div><strong class="num">Sample: 83%</strong></div>
+        </div>
+        <div class="insight-box"><strong>Notis might ask:</strong><p>“Connection looks different for everyone. Is there a part of your life where you'd like to feel more connected?”</p><small>Illustrative visualization percentages are not validated MHC-SF scoring or real participant data.</small></div>
+        <div class="actions-row"><button class="btn primary" data-next="actions">Choose what matters to you →</button></div>
+      </section>
+
+      <section class="screen" id="actions" aria-labelledby="actions-title" hidden>
+        <div class="eyebrow">TAKE MEANINGFUL ACTION</div>
+        <h1 id="actions-title">One step is <em>enough to begin.</em></h1>
+        <p class="lead">Select what you'd like to focus on. The next steps change to match your choice—without pretending an AI model is running behind the scenes.</p>
+        <fieldset class="choice-field"><legend>Where would you like to make progress?</legend><label><input type="radio" name="dimension" value="connection" checked> Connection</label><label><input type="radio" name="dimension" value="inner"> Inner State</label><label><input type="radio" name="dimension" value="alignment"> Alignment</label></fieldset>
+        <p class="card-intro">Which of these feels manageable right now?</p>
+        <div id="action-options" class="option-list" aria-live="polite"></div>
+        <p id="action-status" class="status" role="status">Choose a step to continue.</p>
+        <div class="actions-row"><button id="action-continue" class="btn primary" data-next="connect" disabled>Continue with my step →</button><button id="skip-action" class="btn outline">I'd rather explore support →</button></div>
+      </section>
+
+      <section class="screen" id="connect" aria-labelledby="connect-title" hidden>
+        <div class="eyebrow">CONNECT WITH HUMANS</div>
+        <h1 id="connect-title">Technology should lead <em>back to people.</em></h1>
+        <p class="lead">Not every useful next step belongs in an app. Notis could help people find a friend, explore a student organization, or choose a supportive group experience.</p>
+        <div class="cards two">
+          <article class="card"><span class="mini-label">ON YOUR OWN TERMS</span><h3>Reach someone you know</h3><p>A short message or conversation can be more achievable than attending a new event.</p><div class="tag">Real-world action</div></article>
+          <article class="card"><span class="mini-label">FUTURE PILOT CONCEPT</span><h3>Notis Connection Circle</h3><p>A voluntary, facilitated gathering designed around belonging and shared interests. This is a concept—not an event accepting registrations.</p><div class="tag">Illustrative concept</div></article>
+        </div>
+        <div class="insight-box"><strong>Your choice matters.</strong><p>You can say yes, no, or not yet. A recommendation should fit your environment and comfort level.</p></div>
+        <div class="actions-row"><button class="btn primary" data-next="reflect">See how follow-up could work →</button></div>
+      </section>
+
+      <section class="screen" id="reflect" aria-labelledby="reflect-title" hidden>
+        <div class="eyebrow">REFLECT & MOVE FORWARD</div>
+        <h1 id="reflect-title">Notice progress. <em>Keep what works.</em></h1>
+        <p class="lead">A future weekly check-in could ask if your action felt useful, what made it easier or harder, and whether you'd like to adjust your plan.</p>
+        <div class="reflection card"><span class="mini-label">YOUR CHOSEN STEP · CURRENT DEMO SESSION</span><h3 id="selected-summary">No action selected</h3><p id="selected-desc">You can explore without selecting a step.</p><fieldset class="choice-field"><legend>Imagine trying that step. What would you tell Notis?</legend><label><input type="radio" name="outcome" value="helped"> It helped</label><label><input type="radio" name="outcome" value="hard"> It was harder than expected</label><label><input type="radio" name="outcome" value="notyet"> I haven't tried it yet</label></fieldset><div id="reflection-response" class="insight-box" aria-live="polite">Choose an answer to see how Notis could respond.</div></div>
+        <div class="cards two"><article class="card"><span class="mini-label">REAL EXPERIENCE</span><h3>Your Alignment Check</h3><p>Ready to reflect on your own well-being? Visit the existing assessment on our website.</p><a href="https://www.notishealth.com/alignment-check" target="_blank" rel="noopener noreferrer">Open Alignment Check ↗</a></article><article class="card"><span class="mini-label">HELP SHAPE NOTIS</span><h3>Tell us what matters</h3><p>Help us understand what was useful, what was missing, and what would make this experience worth returning to. Our short feedback form opens separately.</p><a class="btn primary feedback-link" id="feedback-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Share feedback ↗</a><p id="feedback-not-configured" class="status">Feedback form link not configured yet. The Notis team is setting up the survey.</p><button id="copy-feedback" class="text-btn" type="button">Copy the feedback questions instead →</button><p id="copy-status" class="status" role="status"></p></article></div>
+        <div class="actions-row"><button class="btn primary" id="restart">Explore again ↺</button><a class="btn outline" href="https://www.notishealth.com/" target="_blank" rel="noopener noreferrer">Back to Notis Health ↗</a></div>
+      </section>
+      <footer>Notis Health · Demo concept V1 · Educational preview only. Not a diagnosis, therapy service, or emergency resource.</footer>
+    </main>
+  </div>
+</body>
+</html>
