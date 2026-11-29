@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/demo-v1/",
+      "permanent": false
+    }
+  ]
+}
