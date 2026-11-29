@@ -45,3 +45,7 @@ Open `demo-v1/index.html` in a browser, or run `python -m http.server 8000` from
 ## Suggested next checkpoint
 
 Wire the public demo's feedback invitation to a real opt-in feedback channel before public launch. The current copy button does **not** submit feedback. Avoid collecting assessment responses in an unapproved form.
+
+## Feedback collection update
+
+The final screen supports an actual external Google Forms feedback link. See `FEEDBACK_SETUP.md`. The link remains hidden until `feedback-config.js` contains a valid respondent URL. The copy-questions fallback remains available. This demo cannot submit feedback until the form is configured and tested.

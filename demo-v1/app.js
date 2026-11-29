@@ -71,6 +71,22 @@ document.querySelectorAll('input[name="outcome"]').forEach(el=>el.addEventListen
   document.getElementById('reflection-response').textContent={helped:'That is useful to know. Which part of this experience would you want to keep in your routine?',hard:'Thanks for noticing. Would a smaller step or a different approach feel more realistic next time?',notyet:'No pressure. Would you prefer to keep the step, adjust it, or let it go for now?'}[el.value];
 }));
 document.getElementById('restart').addEventListener('click',reset);
+// Enable the feedback button only for a configured HTTPS Google Forms respondent link.
+(function initializeFeedbackLink(){
+  const button = document.getElementById('feedback-link');
+  const status = document.getElementById('feedback-not-configured');
+  const configured = window.NOTIS_FEEDBACK_FORM_URL;
+  if (typeof configured !== 'string' || !configured.trim()) return;
+  try {
+    const url = new URL(configured.trim());
+    const validHost = url.hostname === 'docs.google.com' || url.hostname === 'forms.gle';
+    const validPath = url.hostname === 'forms.gle' || (url.pathname.startsWith('/forms/') && url.pathname.endsWith('/viewform'));
+    if(url.protocol !== 'https:' || !validHost || !validPath) throw new Error('Expected Google Forms respondent URL');
+    button.href = url.href;
+    button.hidden = false;
+    status.hidden = true;
+  } catch(e) { status.textContent = 'Feedback is not available yet. Check that the respondent link is an HTTPS Google Forms viewform or forms.gle URL.'; }
+})();
 document.getElementById('copy-feedback').addEventListener('click',async()=>{
   const message='Notis demo feedback\n1. What felt most useful?\n2. What was confusing or missing?\n3. Would you take the suggested action? Why or why not?\n4. Would you want a human connection option?\n5. What would make you return?';
   try{await navigator.clipboard.writeText(message);document.getElementById('copy-status').textContent='Questions copied. Nothing has been submitted.';}

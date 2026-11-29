@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="assets/notis-bell.png">
   <link rel="stylesheet" href="styles.css">
+  <script src="feedback-config.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -25,7 +26,7 @@
         <button data-step="connect"><span>04</span> Connect with people</button>
         <button data-step="reflect"><span>05</span> Reflect & move forward</button>
       </nav>
-      <div class="side-bottom"><div class="eyebrow">DEMO PREVIEW · V1</div><p>Sample results and stories are illustrative. No login or personal data collection.</p><a href="https://www.notishealth.com/" target="_blank" rel="noopener noreferrer">Visit Notis Health ↗</a></div>
+      <div class="side-bottom"><div class="eyebrow">DEMO PREVIEW · V1</div><p>Sample results and stories are illustrative. No login or personal data is collected by this demo. An optional external feedback form may collect the answers you choose to submit.</p><a href="https://www.notishealth.com/" target="_blank" rel="noopener noreferrer">Visit Notis Health ↗</a></div>
     </aside>
     <main class="main">
       <div class="notice"><span class="notice-dot"></span><strong>Interactive product preview</strong><span>Illustrative examples—not an assessment, AI coach, or active messaging service.</span></div>
@@ -87,7 +88,7 @@
         <h1 id="reflect-title">Notice progress. <em>Keep what works.</em></h1>
         <p class="lead">A future weekly check-in could ask if your action felt useful, what made it easier or harder, and whether you'd like to adjust your plan.</p>
         <div class="reflection card"><span class="mini-label">YOUR CHOSEN STEP · CURRENT DEMO SESSION</span><h3 id="selected-summary">No action selected</h3><p id="selected-desc">You can explore without selecting a step.</p><fieldset class="choice-field"><legend>Imagine trying that step. What would you tell Notis?</legend><label><input type="radio" name="outcome" value="helped"> It helped</label><label><input type="radio" name="outcome" value="hard"> It was harder than expected</label><label><input type="radio" name="outcome" value="notyet"> I haven't tried it yet</label></fieldset><div id="reflection-response" class="insight-box" aria-live="polite">Choose an answer to see how Notis could respond.</div></div>
-        <div class="cards two"><article class="card"><span class="mini-label">REAL EXPERIENCE</span><h3>Your Alignment Check</h3><p>Ready to reflect on your own well-being? Visit the existing assessment on our website.</p><a href="https://www.notishealth.com/alignment-check" target="_blank" rel="noopener noreferrer">Open Alignment Check ↗</a></article><article class="card"><span class="mini-label">HELP SHAPE NOTIS</span><h3>Tell us what matters</h3><p>What felt useful? What was missing? This preview does not collect or send feedback yet—please share it with the Notis team through your existing contact channels.</p><button id="copy-feedback" class="text-btn">Copy feedback questions →</button><p id="copy-status" class="status" role="status"></p></article></div>
+        <div class="cards two"><article class="card"><span class="mini-label">REAL EXPERIENCE</span><h3>Your Alignment Check</h3><p>Ready to reflect on your own well-being? Visit the existing assessment on our website.</p><a href="https://www.notishealth.com/alignment-check" target="_blank" rel="noopener noreferrer">Open Alignment Check ↗</a></article><article class="card"><span class="mini-label">HELP SHAPE NOTIS</span><h3>Tell us what matters</h3><p>Help us understand what was useful, what was missing, and what would make this experience worth returning to. Our short feedback form opens separately.</p><a class="btn primary feedback-link" id="feedback-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Share feedback ↗</a><p id="feedback-not-configured" class="status">Feedback form link not configured yet. The Notis team is setting up the survey.</p><button id="copy-feedback" class="text-btn" type="button">Copy the feedback questions instead →</button><p id="copy-status" class="status" role="status"></p></article></div>
         <div class="actions-row"><button class="btn primary" id="restart">Explore again ↺</button><a class="btn outline" href="https://www.notishealth.com/" target="_blank" rel="noopener noreferrer">Back to Notis Health ↗</a></div>
       </section>
       <footer>Notis Health · Demo concept V1 · Educational preview only. Not a diagnosis, therapy service, or emergency resource.</footer>
